@@ -1,7 +1,7 @@
-# Welcome to the firestore wiki!
+# Welcome to the firestoreadmin wiki!
 
 ##  What this utility does
-This utility allow you execute queries against google firestore database . Documents can be directly opened from the result. Following features are enabled
+This utility allows you execute queries against google firestore database . Documents can be directly opened from the result. Following features are enabled
 1. select query
 2. where clause
 3. limit
